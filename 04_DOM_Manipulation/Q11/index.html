@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM - Q11: Student Management System Using JavaScript DOM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+
+<h1>Student Registration Form</h1>
+<form id="studentForm" novalidate>
+  <p><label>Student Name <input id="studentName" required></label></p>
+  <p><label>Roll Number <input id="rollNumber" required></label></p>
+  <p><label>Section <input id="section" required></label></p>
+  <p><label>Age <input id="age" type="number" min="1" required></label></p>
+  <p><label>Address <input id="address" required></label></p>
+  <p><label>Phone Number <input id="phone" required></label></p>
+  <button type="submit">Add Student</button>
+  <button type="reset" id="clearForm">Clear Form</button>
+</form>
+<p id="status" role="status"></p>
+<h2>Student Records</h2>
+<table id="recordsTable">
+  <thead><tr><th>Roll No.</th><th>Name</th><th>Section</th><th>Age</th><th>Address</th><th>Phone</th><th>Action</th></tr></thead>
+  <tbody></tbody>
+</table>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
